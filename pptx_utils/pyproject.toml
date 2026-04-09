@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pptx-utils"
+version = "0.1.0"
+description = "Split PPTX into single-slide files and merge PPTX files in filename order"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "python-pptx>=1.0.0,<2.0.0",
+]
+
+[project.scripts]
+pptx-utils = "pptx_utils.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pptx_utils*"]

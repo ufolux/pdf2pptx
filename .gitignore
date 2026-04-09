@@ -22,3 +22,26 @@ Thumbs.db
 *.flatopc.xml
 *.roundtrip.pptx
 slides-flatopc/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local generated PPTX artifacts
+pptx_utils/split-out/
+pptx_utils/split-output/
+pptx_utils/merged_from_split.pptx
+pptx-utils/split-out/
+pptx-utils/split-output/
+pptx-utils/merged_from_split.pptx
