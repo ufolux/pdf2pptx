@@ -1,0 +1,24 @@
+# Build output
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE folders
+.vs/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test/generated artifacts
+*.flatopc.xml
+*.roundtrip.pptx
+slides-flatopc/
